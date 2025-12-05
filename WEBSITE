@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RNDWRK x JABZ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>RNDWRK x JABZ Boxing</h1>
+    <p>Boxing • Conditioning • Personal Training</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome</h2>
+      <p>This is where we’ll plug in your MGX-generated layout and content.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
